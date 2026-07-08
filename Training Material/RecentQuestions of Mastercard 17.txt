@@ -1,0 +1,32 @@
+explain last project.
+java 8
+what is lambda and stream explain internal working 
+why funcntional interface introduced.
+what's the difference between stream and normal for loop.
+ 
+Spring boot
+How spring boot application start up step by step.
+lifecycle of bean.
+explain application context.
+how DI inejection works.
+explain internal working of @transactional annotation
+Explain spring security 
+How @transactional works internally.
+ 
+Security
+how filter and interceptors works internally.
+explain encryption and encoding with difference.
+How to save encrypted password in DB.
+How to encrypt one field in request.
+ 
+ 
+Microservice 
+DIfference betweeb monolith and micorservice architecture .
+ 
+ 
+Design Pattern
+what is singleton and factory design pattern.
+ 
+Deployment 
+How to deploy spring application.
+Types of deployment.
